@@ -1,0 +1,13 @@
+name: form-text
+bundleName: FLOWNET_FORM_TEXT
+form: true
+dependencies:
+  - path: dist/two
+    package: "@flownet/form-node-core"
+    version: ^0.1
+  - package: react-copy-to-clipboard
+    version: ^5.1
+  - package: "@mui/material"
+    version: ^5
+  - package: "@mui/icons-material"
+    version: ^5
