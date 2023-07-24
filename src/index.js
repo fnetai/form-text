@@ -1,3 +1,4 @@
+"use strict";
 import React from "react";
 import Base from "@flownet/form-node-core/dist/two";
 import TextField from "@mui/material/TextField";
