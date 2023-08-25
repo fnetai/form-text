@@ -4,7 +4,7 @@ targets:
     deploy:
       params:
         name: "@flownet/form-text"
-        version: 0.1.4
+        version: 0.1.5
   - name: gitlab
     enabled: true
     deploy:
@@ -12,5 +12,5 @@ targets:
         name: form-text
         branch: staging
     build:
-      id: 2e30e0a5-0583-4622-ac7d-5bcfd5a3d5b9
-      ts: 1690233653294
+      id: 44640569-5484-43f9-a1b6-d2d2f75c3968
+      ts: 1692927657199
