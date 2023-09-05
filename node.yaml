@@ -1,6 +1,7 @@
 name: form-text
 bundleName: FLOWNET_FORM_TEXT
-form: true
+features:
+  form: true
 dependencies:
   - path: dist/two
     package: "@flownet/form-node-core"
