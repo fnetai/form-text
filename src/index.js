@@ -1,6 +1,6 @@
 "use strict";
 import React from "react";
-import Base from "@flownet/form-node-core/dist/two";
+import Layout from "@flownet/react-layout-asya";
 import TextField from "@mui/material/TextField";
 import ContentCopyIcon from "@mui/icons-material/ContentCopy";
 import InputAdornment from "@mui/material/InputAdornment";
@@ -44,7 +44,7 @@ export default (props) => {
     }, []);
 
     return (
-        <Base {...props}>
+        <Layout {...props}>
             <TextField
                 fullWidth
                 autoFocus={true}
@@ -95,6 +95,6 @@ export default (props) => {
                     },
                 }}
             />
-        </Base>
+        </Layout>
     );
 };
