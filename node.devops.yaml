@@ -1,19 +1,11 @@
 targets:
   - name: npm
     enabled: true
-    deploy:
-      params:
-        name: "@flownet/form-text"
-        version: 0.2.4
-    build:
-      id: 326OO211dT5y2Sb5szPFWY24
-      ts: 1696559432685
-  - name: gitlab
+    params:
+      name: "@flownet/form-text"
+      version: 0.2.5
+  - name: gcs
     enabled: true
-    deploy:
-      params:
-        name: form-text
-        branch: staging
-    build:
-      id: 326OO211dT5y2Sb5szPFWY24
-      ts: 1696559446372
+    params:
+      name: "@flownet/form-text"
+      version: 0.2.5

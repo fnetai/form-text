@@ -1,3 +1,4 @@
 name: form-text
 features:
   form: true
+  cli: false
