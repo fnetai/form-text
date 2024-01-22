@@ -3,9 +3,9 @@ targets:
     enabled: true
     params:
       name: "@flownet/form-text"
-      version: 0.2.5
-  - name: gcs
+      version: 0.2.6
+  - name: fnet-package
     enabled: true
     params:
       name: "@flownet/form-text"
-      version: 0.2.5
+      version: 0.2.6

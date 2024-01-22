@@ -1,4 +1,4 @@
 name: form-text
-features:
-  form: true
-  cli: false
+
+npm::name: "@flownet/form-text"
+s::repo.url: https://gitlab.com/fnetai/form-text.git
