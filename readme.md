@@ -1,21 +1,20 @@
-# @flownet/form-text
+# @fnet/form-text
 
-The project consists of a modern and user-friendly text input form that is built on top of the popular library React.js. The text form, developed via `@flownet/form-text`, focuses on providing an effortless and effective user engagement channel.
+## Introduction
+
+The `@fnet/form-text` is a simple React component designed to provide users with a flexible text input field within a form layout. It integrates essential features such as the ability to copy text to the clipboard and customizable text field properties. The component focuses on ease of use and offers a straightforward solution for handling text input in a React application.
+
+## How It Works
+
+The `@fnet/form-text` component utilizes a `TextField` from Material-UI to create a customizable text input area within a React layout. Users can input text, which can be configured to meet specific requirements like multiline input, read-only mode, and more. The integrated copy-to-clipboard function allows users to easily copy the input text to their clipboard with a simple click, triggering a confirmation snackbar.
 
 ## Key Features
 
-The text form is **intuitive and easily configurable**, with key functionalities including:
+- **Customizable Input Field**: Users can set options such as `disabled`, `multiline`, `rows`, `placeholder`, and `variant` to tailor the input field to specific needs.
+- **Copy to Clipboard Functionality**: Includes a built-in feature to copy the input text to the clipboard, with a visual confirmation using a snackbar.
+- **Responsive Design**: Automatically adjusts text size and padding for a comfortable user experience across different devices.
+- **Integrated with React Layouts**: Works seamlessly within existing React layouts to provide a uniform appearance with other form components.
 
-- **Text Input**: Users can input text into the form field. This text can be a single line or multiple lines.
+## Conclusion
 
-- **Contain Redo Functionality**: When any modification is made to the value of the field, a change event is triggered and the new value is set.
-
-- **Clipboard Functionality**: Users have the ability to copy all text entered into the input field. The 'Copy to Clipboard' functionality is provided as an end adornment of the input field, represented by an icon button. On copying, a notification pops up conveying the success of the copy operation.
-
-- **Styling and Customization**: The look and feel of the text field can be easily modified according to the requirements as styling can be applied to the text input form. The customization allows control over properties like type, multiline, rows, required, placeholder, and variant. These properties define how the text field behaves and appears.
-
-- **Read-only Mode**: The text input field can be made read-only, preventing any modifications.
-
-- **Form Export**: The form allows external handling of setting values, being particularly useful when you need to update the form fields' value from outside the component.
-
-Overall, this project creates a **versatile and user-friendly** text form mechanism contributing to improved user experience.
+The `@fnet/form-text` component is a helpful addition for React developers looking for a customizable text input field with integrated copy-to-clipboard functionality. It offers straightforward configuration options and integrates well within form layouts, ultimately enhancing user interactions with minimal effort.
