@@ -1,6 +1,6 @@
 targets:
   type: npm
   enabled: true
-  version: 0.2.12
+  version: 0.2.13
   params:
     name: "@fnet/form-text"
