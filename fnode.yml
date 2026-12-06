@@ -2,7 +2,7 @@ name: form-text
 
 npm::name: "@fnet/form-text"
 
-s::repo.url: https://gitlab.com/fnetai/form-text.git
+s::repo.url: https://github.com/fnetai/form-text.git
 
 features:
   cli: false
