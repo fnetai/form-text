@@ -32,14 +32,14 @@ of answer (text, email, url, tel, number, date), and from it follow the keyboard
 shows, the check, and the value the flow gets. It is the frame of a screen
 (`@fnet/react-layout-asya`) with one field in it.
 
-The documents describe `@fnet/form-text` 0.2.12, on `@fnet/react-layout-asya` 0.2.3, built
+The documents describe `@fnet/form-text` 0.2.13, on `@fnet/react-layout-asya` 0.2.3, built
 with the Flownet CLI after 1.28.0.
 
 ## Documents
 
 | Document | Holds |
 | --- | --- |
-| `expert/reference/form-text.md` | the reference: the step in a flow and its result, every key of `input`, each kind of answer with what is accepted and what is answered, the messages and other languages, a check of its own, the form object, what changed from 0.2.11, limits, symptoms |
+| `expert/reference/form-text.md` | the reference: the step in a flow and its result, every key of `input`, each kind of answer with what is accepted and what is answered, the messages and other languages, a check of its own, the exported checks, the form object, what changed from 0.2.11, limits, symptoms |
 
 ## Sources
 

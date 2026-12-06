@@ -211,3 +211,12 @@ test('copy: a button that copies what is in the field', async () => {
   assert.equal(button.textContent, 'Copied');
   await screen.remove();
 });
+
+test('the checks are exported, for a form with fields of its own', () => {
+  const { check, numberOf, MESSAGES } = lib;
+  assert.equal(check('ada@example.com', { type: 'email' }), true);
+  assert.equal(check('ada', { type: 'email' }), MESSAGES.email);
+  assert.equal(check('5', { type: 'number', min: 10 }), 'Please enter 10 or more.');
+  assert.equal(numberOf('2,5'), 2.5);
+  assert.ok(Number.isNaN(numberOf('two')));
+});

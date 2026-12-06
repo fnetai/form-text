@@ -1,7 +1,11 @@
 import React from "react";
 import Layout from "@fnet/react-layout-asya";
 
-import check, { numberOf } from "./check";
+import check, { numberOf, MESSAGES } from "./check";
+
+// The checks, for a form that has fields of its own (@fnet/form-fields): the same kinds of
+// answer, checked the same way and said in the same words.
+export { check, numberOf, MESSAGES };
 
 /**
  * A question that is answered by typing: a word, a sentence, a few lines, an email address,

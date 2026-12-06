@@ -63,7 +63,7 @@ queries:
 
 # `@fnet/form-text`
 
-The reference for `@fnet/form-text` 0.2.12, on `@fnet/react-layout-asya` 0.2.3, built with
+The reference for `@fnet/form-text` 0.2.13, on `@fnet/react-layout-asya` 0.2.3, built with
 the Flownet CLI after 1.28.0 and run with React 18.3. Each statement about what is accepted
 and what is answered is a test in `tests/text.test.mjs`, which types into the form in a DOM.
 
@@ -198,6 +198,24 @@ input:
 
 It runs after the checks of the `type`, on the answer (for a number, the number). A text is
 shown as the reason; `false` refuses without one; anything else lets the answer go.
+
+## The checks, for another form
+
+The package also exports what it checks with, so that a form with fields of its own checks
+the same kinds of answer the same way and says it in the same words:
+
+```js
+import { check, numberOf, MESSAGES } from '@fnet/form-text';
+
+check('ada', { type: 'email' });               // 'That does not look like an email address.'
+check('5', { type: 'number', min: 10 });       // 'Please enter 10 or more.'
+check('ada@example.com', { type: 'email' });   // true
+numberOf('2,5');                               // 2.5
+```
+
+`check(text, input)` takes the keys of `input` that are about the answer (`type`, `min`,
+`max`, `integer`, `minLength`, `maxLength`, `pattern`, `messages`). It does not look at
+`required`. `@fnet/form-fields` uses it.
 
 ## The form object
 
