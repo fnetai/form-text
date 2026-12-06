@@ -1,20 +1,44 @@
 # @fnet/form-text
 
-## Introduction
+The Flownet form for a question that is answered by typing: a word, a sentence, lines of
+text, an email address, a web address, a phone number, a number, a day.
 
-The `@fnet/form-text` is a simple React component designed to provide users with a flexible text input field within a form layout. It integrates essential features such as the ability to copy text to the clipboard and customizable text field properties. The component focuses on ease of use and offers a straightforward solution for handling text input in a React application.
+```yaml
+- name:
+    form: npm:@fnet/form-text
+    props:
+      title: What should we call you?
+      input:
+        placeholder: Type your answer here
+        required: true
+    result: name
 
-## How It Works
+- guests:
+    form: npm:@fnet/form-text
+    props:
+      title: How many are coming?
+      input: { type: number, integer: true, min: 1, max: 10 }
+    result: guests        # a number
+```
 
-The `@fnet/form-text` component utilizes a `TextField` from Material-UI to create a customizable text input area within a React layout. Users can input text, which can be configured to meet specific requirements like multiline input, read-only mode, and more. The integrated copy-to-clipboard function allows users to easily copy the input text to their clipboard with a simple click, triggering a confirmation snackbar.
+One word, `type`, says the kind of answer: `text`, `email`, `url`, `tel`, `number`, `date`,
+`password`, and `multiline: true` for lines. From it follow the keyboard a phone shows, the
+check, and the value the flow gets.
 
-## Key Features
+- `required`, `min`, `max`, `integer`, `minLength`, `maxLength`, `pattern`, and a `validate`
+  of your own. What cannot be sent is not sent, and the reason is shown.
+- `messages` gives the words in another language.
+- Sent with the button or with Enter (Ctrl or Cmd with Enter in a field with lines).
+- A plain field in the frame of `@fnet/react-layout-asya`: readable on any screen, dark when
+  the reader's screen is, no Material UI.
 
-- **Customizable Input Field**: Users can set options such as `disabled`, `multiline`, `rows`, `placeholder`, and `variant` to tailor the input field to specific needs.
-- **Copy to Clipboard Functionality**: Includes a built-in feature to copy the input text to the clipboard, with a visual confirmation using a snackbar.
-- **Responsive Design**: Automatically adjusts text size and padding for a comfortable user experience across different devices.
-- **Integrated with React Layouts**: Works seamlessly within existing React layouts to provide a uniform appearance with other form components.
+As a React component:
 
-## Conclusion
+```jsx
+import FormText from '@fnet/form-text';
 
-The `@fnet/form-text` component is a helpful addition for React developers looking for a customizable text input field with integrated copy-to-clipboard functionality. It offers straightforward configuration options and integrates well within form layouts, ultimately enhancing user interactions with minimal effort.
+<FormText title="Email?" input={{ type: 'email', required: true }} actionAnswer={(email) => ...} />
+```
+
+The reference:
+[.justai/expert/reference/form-text.md](https://github.com/fnetai/form-text/blob/main/.justai/expert/reference/form-text.md).
