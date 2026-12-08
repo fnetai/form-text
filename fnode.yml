@@ -5,6 +5,7 @@ npm::name: "@fnet/form-text"
 s::repo.url: https://github.com/fnetai/form-text.git
 
 features:
+  s::runtime.type: bun
   cli: false
   app: false
   
